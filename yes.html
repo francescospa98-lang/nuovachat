@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>TI AMOOOO</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Comic Sans MS', cursive;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    overflow:hidden;
+}
+
+.box{
+    background:white;
+    padding:40px;
+    border-radius:30px;
+    animation:zoom 1s ease;
+}
+
+@keyframes zoom{
+    from{transform:scale(0)}
+    to{transform:scale(1)}
+}
+
+h1{
+    color:#ff2e63;
+    font-size:40px;
+    animation:pulse 1s infinite alternate;
+}
+
+@keyframes pulse{
+    from{transform:scale(1)}
+    to{transform:scale(1.1)}
+}
+
+img{
+    width:250px;
+}
+
+.heart{
+    position:absolute;
+    color:red;
+    font-size:20px;
+    animation:float 6s linear infinite;
+}
+
+@keyframes float{
+    from{transform:translateY(100vh)}
+    to{transform:translateY(-10vh)}
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <img src="gif2.gif">
+    <h1>TI AMOOOOOOO BIMBA ❤️</h1>
+</div>
+
+<script>
+setInterval(()=>{
+    const heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(Math.random()*25+15)+"px";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>heart.remove(),6000);
+},250);
+</script>
+
+</body>
+</html>
